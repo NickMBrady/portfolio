@@ -82,7 +82,7 @@ const Main = styled.div`
   flex-grow: 1;
   /* The nav is a floating panel now, so its 9px top margin comes off the
      scroll area as well as its own height. */
-  height: calc(100vh - 100px);
+  height: calc(100vh - 6.25rem);
   overflow-y: auto;
   scrollbar-width: none; /* Firefox */
   scrollbar-color: var(--dividing-line) var(--background); /* Firefox */
@@ -103,15 +103,15 @@ const MainGrid = styled.div`
 `;
 
 /* The two columns were drawn with hairline rules; as glass they become the
-   panels themselves. The 4px margins meet in the middle for a gutter the
+   panels themselves. The 0.25rem margins meet in the middle for a gutter the
    width of the home page's bento gap. */
 const ExperienceSection = styled(GlassPanel)`
   display: flex;
   align-items: flex-start; /* Align items to the top */
   justify-content: center;
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
 `;
 
 const ContentSection = styled(GlassPanel)`
@@ -120,11 +120,11 @@ const ContentSection = styled(GlassPanel)`
   align-items: flex-start;
   justify-content: flex-start; /* Push items to the top */
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
 
   @media (max-width: 576px) {
-    padding-bottom: 100px;
+    padding-bottom: 6.25rem;
   }
 `;
 
@@ -135,7 +135,7 @@ const Row = styled.div`
   width: 100%;
   /* margin-top: 20px; */
   /* margin-bottom: 80px; */
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
   @media (max-width: 800px) {
     flex-direction: column;
   }
@@ -143,76 +143,76 @@ const Row = styled.div`
 
 const Column70 = styled.div`
   flex-basis: 70%;
-  padding: 70px;
+  padding: 4.375rem;
 
   @media (max-width: 1000px) {
-    padding: 25px;
+    padding: 1.5625rem;
   }
   @media (max-width: 800px) {
-    padding: 30px;
-    padding-bottom: 0px;
+    padding: 1.875rem;
+    padding-bottom: 0rem;
   }
 `;
 
 const Column30 = styled.div`
-  padding: 20px;
-  padding-top: 70px;
+  padding: 1.25rem;
+  padding-top: 4.375rem;
 
   @media (max-width: 800px) {
-    padding-top: 0px; 
-    padding-bottom: 30px;
+    padding-top: 0rem; 
+    padding-bottom: 1.875rem;
   }
 `;
 
 const ExperienceDate = styled.p`
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 300;
   margin: 0;
   color: var(--muted-ink);
-  padding-bottom: 20px;
+  padding-bottom: 1.25rem;
 `;
 
 const ExperienceTitle = styled.h3`
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 500;
   margin: 0;
-  padding-bottom: 5px;
+  padding-bottom: 0.3125rem;
 `;
 
 
 const Paragraph = styled.p`
-  padding-left: 20px;
-  padding-bottom: 20px;
-  font-size: 16px;
+  padding-left: 1.25rem;
+  padding-bottom: 1.25rem;
+  font-size: 1rem;
   font-weight: 200;
   line-height: 1.5;
-  margin: 0px;
+  margin: 0rem;
 
   @media (max-width: 1000px) {
-    font-size: 14px;
-    padding-bottom: 15px;
-    padding-left: 10px;
+    font-size: 0.875rem;
+    padding-bottom: 0.9375rem;
+    padding-left: 0.625rem;
   }
 
   @media (max-width: 800px) {
-    padding-left: 10px;
-    padding-bottom: 10px;
-    font-size: 14px;
+    padding-left: 0.625rem;
+    padding-bottom: 0.625rem;
+    font-size: 0.875rem;
   }
 `;
 
 
 const BoldTitle = styled.a`
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: bolder;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   transform: rotate(180deg);
   transition: color 1s ease;
-  padding-bottom: 40px;
+  padding-bottom: 2.5rem;
 
   @media (max-width: 800px) {
-    font-size: 20px;
-    padding-bottom: 20px;
+    font-size: 1.25rem;
+    padding-bottom: 1.25rem;
   }
 `;

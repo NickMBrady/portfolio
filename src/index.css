@@ -1,6 +1,21 @@
 :root {
   --background-color: #04070c;
 
+  /* The global zoom lever. Every length on the site is expressed in rem, so
+     changing this one number rescales the whole UI the way the browser's own
+     zoom does -- type, padding, panel radii, borders and all. 1 is the size
+     everything was originally drawn at; the site ships a little under that.
+
+       document.documentElement.style.setProperty('--ui-scale', 0.9)
+
+     100% rather than a hardcoded 16px so a reader who has raised their
+     browser's default font size still gets it; --ui-scale multiplies their
+     preference instead of overriding it. Viewport-relative things are
+     deliberately left out of the scaling: media-query breakpoints, and the
+     ambient background glows in glass.js, which are pinned to the viewport. */
+  --ui-scale: 0.75;
+  font-size: calc(100% * var(--ui-scale));
+
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;

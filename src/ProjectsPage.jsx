@@ -9,6 +9,7 @@ import { BubbleDiv, KeywordBubble } from './Bubbles';
 import GlassGlobalStyle from './GlassGlobalStyle';
 import GlassPanel from './GlassPanel';
 import {
+  rem,
   glassSurface,
   flushPanel,
   REVEAL_FILL,
@@ -219,17 +220,17 @@ Simulated fatigue, stress, and stiffness before ordering part machining and supe
 const Main = styled.div`
   position: relative;
   flex-grow: 1;
-  height: calc(100vh - 200px);
+  height: calc(100vh - 12.5rem);
   overflow-y: auto;
   scrollbar-width: none; /* Firefox */
   scrollbar-color: var(--dividing-line) transparent; /* Firefox */
   overflow-x: hidden;
   @media (max-width: 800px) {
-    height: calc(100vh - 120px);
+    height: calc(100vh - 7.5rem);
   }
 
   @media (max-width: 576px) {
-    height: calc(100vh - 75px);
+    height: calc(100vh - 4.6875rem);
   }
 
 `;
@@ -254,11 +255,11 @@ const ProjectsSection = styled(GlassPanel)`
   align-items: flex-start; /* Align items to the top */
   justify-content: center;
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
   /* The rows to the right draw no left edge of their own, so this bar carries
      the divider between the two columns itself. */
-  border-right: 0.5px solid var(--dividing-line);
+  border-right: 0.03125rem solid var(--dividing-line);
 `;
 
 const ContentSection = styled.div`
@@ -271,19 +272,19 @@ const ContentSection = styled.div`
   overflow-y: visible; /* allow vertical overflow for scrolling */
 
   @media (max-width: 576px) {
-    padding-bottom: 100px;
+    padding-bottom: 6.25rem;
   }
 `;
 
 const LeftCol = styled.div`
   flex-basis: 30%;
-  padding: 70px;
+  padding: 4.375rem;
 
   @media (max-width: 1000px) {
-    padding: 25px;
+    padding: 1.5625rem;
   }
   @media (max-width: 800px) {
-    padding: 30px;
+    padding: 1.875rem;
     flex: none;
   }
 `;
@@ -293,16 +294,16 @@ const RightCol = styled.div`
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 20px;
-  padding-top: 70px;
+  padding: 1.25rem;
+  padding-top: 4.375rem;
   position: relative;
-  border-left: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
   overflow: hidden;
 
   @media (max-width: 800px) {
-    padding: 30px;
+    padding: 1.875rem;
     flex-basis: auto;
-    height: 200px;
+    height: 12.5rem;
   }
 
 
@@ -334,48 +335,48 @@ const ProjectImage = styled.img`
 `;
 
 const ProjectTitle = styled.h3`
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 600;
   margin: 0;
-  padding-bottom: 35px;
+  padding-bottom: 2.1875rem;
 `;
 
 const Paragraph = styled.p`
-  padding-left: 20px;
-  padding-bottom: 20px;
-  font-size: 16px;
+  padding-left: 1.25rem;
+  padding-bottom: 1.25rem;
+  font-size: 1rem;
   font-weight: 200;
   line-height: 1.5;
-  margin: 0px;
+  margin: 0rem;
 
   @media (max-width: 1000px) {
-    font-size: 14px;
-    padding-bottom: 15px;
-    padding-left: 10px;
+    font-size: 0.875rem;
+    padding-bottom: 0.9375rem;
+    padding-left: 0.625rem;
   }
 
   @media (max-width: 800px) {
-    padding-left: 10px;
-    font-size: 14px;
+    padding-left: 0.625rem;
+    font-size: 0.875rem;
   }
 `;
 
 const BoldTitle = styled.a`
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: bolder;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   transform: rotate(180deg);
   transition: color 1s ease;
-  padding-bottom: 40px;
+  padding-bottom: 2.5rem;
 
   @media (max-width: 800px) {
-    font-size: 20px;
-    padding-bottom: 20px;
+    font-size: 1.25rem;
+    padding-bottom: 1.25rem;
   }
   
   @media (max-width: 576px) {
-    font-size: 16px;
+    font-size: 1rem;
   }
 `;
 
@@ -416,12 +417,12 @@ const RowShell = styled.div`
     left: 0;
     top: 0;
     bottom: 0;
-    width: ${REVEAL}px;
+    width: ${rem(REVEAL)};
     box-sizing: border-box;
     display: flex;
     align-items: center;
-    padding-left: 7px;
-    font-size: 30px;
+    padding-left: 0.4375rem;
+    font-size: 1.875rem;
     line-height: 1;
     color: ${HOVER_INK};
     pointer-events: none;
@@ -453,15 +454,15 @@ const RowTile = styled.div`
   z-index: 1; /* rides above the reveal panel */
   ${glassSurface}
   ${flushPanel}
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
-  letter-spacing: 0.5px;
+  letter-spacing: 0.03125rem;
   /* The slide is the whole hover indication -- no glow, no lit rim. */
   transition: transform 0.3s ease;
 
   ${RowShell}:hover & {
-    transform: translateX(${REVEAL}px);
+    transform: translateX(${rem(REVEAL)});
   }
 
   @media (max-width: 768px) {

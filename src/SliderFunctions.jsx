@@ -8,7 +8,7 @@ export function SampleNextArrow(props) {
   return (
     <div
       className={className}
-      style={{ ...style, opacity: "0.5", paddingLeft: "50px" }}
+      style={{ ...style, opacity: "0.5", paddingLeft: "3.125rem" }}
       onClick={onClick}
     />
   );

@@ -81,12 +81,12 @@ export default function HomePage(){
 const Main = styled.div`
   position: relative;
   flex-grow: 1;
-  height: calc(100vh - 175px);
+  height: calc(100vh - 10.9375rem);
   width: 100%;
 
 
   @media (max-width: 576px) {
-    height: calc(100vh - 80px);
+    height: calc(100vh - 5rem);
     overflow-y: auto;
     /* background-color: red; */
   }
@@ -103,7 +103,7 @@ const MainGrid = styled.div`
   @media (max-width: 576px) {
     grid-template-columns: 1fr;
     grid-template-rows: 1fr 1fr 1fr 1fr;
-    margin-bottom: 100px;
+    margin-bottom: 6.25rem;
     /* grid-template-rows: auto repeat(4, 1fr);  */
     /* height: calc(100vh - 100px); */
     /* overflow-y: auto; */
@@ -114,13 +114,13 @@ const MainGrid = styled.div`
 /* The home bento is flush and square, the way it was originally: cells butt
    against each other and share a single hairline, so they take the glass fill
    but none of the panel chrome. A rim would ring all four sides of every cell
-   and double up into a 3px seam wherever two of them meet, and a radius would
+   and double up into a 0.1875rem seam wherever two of them meet, and a radius would
    leave gaps at the joins. */
 const GridSection = styled(GlassPanel)`
   height: 100%;
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
 `;
 const ImageSection = styled(GridSection)`
   position: relative;
@@ -139,40 +139,40 @@ const SceneLayer = styled.div`
 `;
   
 const DescriptionText = styled.p`
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 200;
-  padding-left: 30px;
-  padding-right: 30px;
-  padding-bottom: 40px;
+  padding-left: 1.875rem;
+  padding-right: 1.875rem;
+  padding-bottom: 2.5rem;
   line-height: 3;
 
   @media (max-width: 1200px) {
-    font-size: 16px;
-    padding-left: 25px;
-    padding-right: 25px;
-    padding-bottom: 35px;
+    font-size: 1rem;
+    padding-left: 1.5625rem;
+    padding-right: 1.5625rem;
+    padding-bottom: 2.1875rem;
   }
 
   @media (max-width: 992px) {
-    font-size: 14px;
-    padding-left: 20px;
-    padding-right: 20px;
-    padding-bottom: 30px;
+    font-size: 0.875rem;
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    padding-bottom: 1.875rem;
   }
 
   @media (max-width: 768px) {
-    font-size: 12px;
-    padding-left: 15px;
-    padding-right: 15px;
-    padding-bottom: 25px;
+    font-size: 0.75rem;
+    padding-left: 0.9375rem;
+    padding-right: 0.9375rem;
+    padding-bottom: 1.5625rem;
   }
 
   @media (max-width: 576px) {
-    font-size: 10px;
-    padding-left: 10px;
-    padding-right: 10px;
-    padding-bottom: 0px;
-    padding-bottom: 0px;
+    font-size: 0.625rem;
+    padding-left: 0.625rem;
+    padding-right: 0.625rem;
+    padding-bottom: 0rem;
+    padding-bottom: 0rem;
   }
 `
 const DescriptionSection = styled(GridSection)`
@@ -205,80 +205,80 @@ const LowerLeftSection = styled(GridSection)`
 
 const BoldTitle = styled.a`
   ${hoverTitle}
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: bolder;
   padding-right: 15%;
 
   @media (max-width: 1200px) {
-    font-size: 35px;
+    font-size: 2.1875rem;
   padding-right: 15%;
   }
 
   @media (max-width: 992px) {
-    font-size: 30px;
+    font-size: 1.875rem;
   padding-right: 10%;
   }
 
   @media (max-width: 768px) {
-    font-size: 25px;
+    font-size: 1.5625rem;
   padding-right: 8%;
   }
 
   @media (max-width: 576px) {
-    font-size: 20px;
+    font-size: 1.25rem;
   padding-right: 5%;
   }
 `;
 
 const PlusIcon = styled.svg`
   ${hoverIcon}
-  height: 115px;
-  width: 115px;
+  height: 7.1875rem;
+  width: 7.1875rem;
 
   @media (max-width: 1200px) {
-    height: 100px;
-    width: 100px;
+    height: 6.25rem;
+    width: 6.25rem;
   }
 
   @media (max-width: 992px) {
-    height: 85px;
-    width: 85px;
+    height: 5.3125rem;
+    width: 5.3125rem;
   }
 
   @media (max-width: 768px) {
-    height: 70px;
-    width: 70px;
+    height: 4.375rem;
+    width: 4.375rem;
   }
 
   @media (max-width: 576px) {
-    height: 55px;
-    width: 55px;
+    height: 3.4375rem;
+    width: 3.4375rem;
   }
 `
 
 const ArrowIcon = styled.svg`
   ${hoverIcon}
-  height: 115px;
-  width: 115px;
+  height: 7.1875rem;
+  width: 7.1875rem;
 
   @media (max-width: 1200px) {
-    height: 100px;
-    width: 100px;
+    height: 6.25rem;
+    width: 6.25rem;
   }
 
   @media (max-width: 992px) {
-    height: 85px;
-    width: 85px;
+    height: 5.3125rem;
+    width: 5.3125rem;
   }
 
   @media (max-width: 768px) {
-    height: 70px;
-    width: 70px;
+    height: 4.375rem;
+    width: 4.375rem;
   }
 
   @media (max-width: 576px) {
-    height: 55px;
-    width: 55px;
+    height: 3.4375rem;
+    width: 3.4375rem;
   }
 `
 
@@ -292,7 +292,7 @@ const ProjectSection = styled(GridSection)`
   flex-basis: 100%;
 
   ${hoverPanelTransition}
-  padding: 0 20px;
+  padding: 0 1.25rem;
 
   &:hover {
     ${hoverLit}

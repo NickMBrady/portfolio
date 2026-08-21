@@ -3,7 +3,7 @@ import styled from 'styled-components';
 
 export const NavSections = styled.div`
   padding: 4rem 2rem;
-  border-left: 1px solid var(--dividing-line);
+  border-left: 0.0625rem solid var(--dividing-line);
   box-sizing: border-box;
 
 
@@ -17,8 +17,8 @@ export const NavSections = styled.div`
 export const NavLogoSection = styled(NavSections)`
   flex-basis: calc(100%/3);
   
-  border-left: 0px;
-  border-top: 0px;
+  border-left: 0rem;
+  border-top: 0rem;
 
   @media (max-width: 576px) {
     display: flex;
@@ -54,11 +54,11 @@ export const NavAboutSection = styled(NavSections)`
 export const Nav = styled.div`
   display: flex;
   width: 100%;
-  border-bottom: 1px solid var(--dividing-line) ;
+  border-bottom: 0.0625rem solid var(--dividing-line) ;
 `
 
 export const NBTitle = styled.p`
-  padding-left: 20px;
+  padding-left: 1.25rem;
 
   @media (max-width: 576px) {
     display: none;

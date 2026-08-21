@@ -76,18 +76,18 @@ const Main = styled.div`
   flex-grow: 1;
   /* The nav is a floating panel now, so its 9px top margin comes off the
      scroll area as well as its own height. */
-  height: calc(100vh - 200px);
+  height: calc(100vh - 12.5rem);
   overflow-y: auto;
   scrollbar-width: none; /* Firefox */
   scrollbar-color: var(--dividing-line) var(--background); /* Firefox */
   overflow-x: hidden;
 
   @media (max-width: 800px) {
-    height: calc(100vh - 120px);
+    height: calc(100vh - 7.5rem);
   }
 
   @media (max-width: 576px) {
-    height: calc(100vh - 75px);
+    height: calc(100vh - 4.6875rem);
   }
 `;
 
@@ -105,15 +105,15 @@ const MainGrid = styled.div`
 `;
 
 /* The two columns were drawn with hairline rules; as glass they become the
-   panels themselves. The 4px margins meet in the middle for a gutter the
+   panels themselves. The 0.25rem margins meet in the middle for a gutter the
    width of the home page's bento gap. */
 const AboutSection = styled(GlassPanel)`
   display: flex;
   align-items: flex-start; /* Align items to the top */
   justify-content: center;
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
 `;
 
 const DescriptionSection = styled(GlassPanel)`
@@ -122,45 +122,45 @@ const DescriptionSection = styled(GlassPanel)`
   flex-direction: column;
   /* justify-content: center; */
   ${flushPanel}
-  border-left: 0.5px solid var(--dividing-line);
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-left: 0.03125rem solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
 
   @media (max-width: 576px) {
-    padding-bottom: 100px;
+    padding-bottom: 6.25rem;
   }
 `;
 
 const DescriptionText = styled.p`
-  margin-top: 50px;
-  font-size: 18px;
+  margin-top: 3.125rem;
+  font-size: 1.125rem;
   font-weight: 200;
-  padding: 30px;
+  padding: 1.875rem;
   line-height: 1.5;
 
   @media (max-width: 576px) {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
 `;
 
 const BoldTitle = styled.a`
-  font-size: 40px;
+  font-size: 2.5rem;
   font-weight: bolder;
   writing-mode: vertical-rl;
   text-orientation: mixed;
   transform: rotate(180deg);
   transition: color 1s ease;
-  padding-bottom: 40px;
+  padding-bottom: 2.5rem;
 
   @media (max-width: 800px) {
-    font-size: 20px;
-    padding-bottom: 20px;
+    font-size: 1.25rem;
+    padding-bottom: 1.25rem;
   }
 `;
 
 const RoundedImage = styled.img`
   /* max-height: 300px; */
   height: 100%;
-  max-height: 500px;
+  max-height: 31.25rem;
   max-width: 30%;
   display: block;
   object-fit: cover;
@@ -179,7 +179,7 @@ const RoundedImage = styled.img`
    than a frame, and it picks up the new --dividing-line automatically. */
 const Section = styled.div`
   width: 100%;
-  border-bottom: 0.5px solid var(--dividing-line);
+  border-bottom: 0.03125rem solid var(--dividing-line);
   display: flex;
   flex-direction: row;
   align-items: center;
@@ -190,19 +190,19 @@ const Section = styled.div`
 `
 
 const AboutHeaderText = styled(DescriptionText)`
-  font-size: 25px;
-  margin-bottom: 50px;
+  font-size: 1.5625rem;
+  margin-bottom: 3.125rem;
   font-weight: 300;
-  padding: 0px 80px;
+  padding: 0rem 5rem;
 
   @media (max-width: 800px) {
-    font-size: 20px;
-    padding-bottom: 20px;
-    padding: 0px 40px;
+    font-size: 1.25rem;
+    padding-bottom: 1.25rem;
+    padding: 0rem 2.5rem;
   }
 
   @media (max-width: 500px) {
-    font-size: 18px;
-    padding: 0px 20px;
+    font-size: 1.125rem;
+    padding: 0rem 1.25rem;
   }
 `

@@ -7,25 +7,25 @@ import { glassPanel, flushPanel } from './glass';
 const CardContainer = styled.div`
   ${glassPanel}
   ${flushPanel}
-  border: 0.5px solid var(--dividing-line);
-  padding: 40px;
+  border: 0.03125rem solid var(--dividing-line);
+  padding: 2.5rem;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  margin: 5px;
+  margin: 0.3125rem;
 
   @media (max-width: 1024px) {
-    padding: 30px;
+    padding: 1.875rem;
   }
 
   @media (max-width: 768px) {
-    padding: 25px;
+    padding: 1.5625rem;
   }
 `;
 
 // Styled component for the Card title
 const CardTitle = styled.h2`
-  font-size: 18px;
+  font-size: 1.125rem;
   font-weight: bold;
   margin: 0;
   color: var(--light-gray);
@@ -33,30 +33,30 @@ const CardTitle = styled.h2`
 
 // Styled component for the Card date
 const CardDate = styled.p`
-  font-size: 14px;
+  font-size: 0.875rem;
   font-weight: 300;
   color: var(--light-gray);
-  margin: 5px 0;
+  margin: 0.3125rem 0;
 `;
 
 // Styled component for the Card description
 const CardDescription = styled.p`
-  font-size: 16px;
+  font-size: 1rem;
   font-weight: 300;
   color: var(--light-gray);
-  margin: 10px 0 0;
+  margin: 0.625rem 0 0;
   line-height: 1.4;
 
   @media (max-width: 1024px) {
-    font-size: 15px;
+    font-size: 0.9375rem;
   }
 
   @media (max-width: 768px) {
-    font-size: 14px;
+    font-size: 0.875rem;
   }
 
   @media (max-width: 480px) {
-    font-size: 13px;
+    font-size: 0.8125rem;
   }
 `;
 

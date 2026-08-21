@@ -1,6 +1,7 @@
 import { createGlobalStyle, css } from 'styled-components';
 import { Nav, NavAboutSection, NavSections } from './NavBarComponent';
 import {
+  rem,
   rootVars,
   pageBackground,
   typography,
@@ -37,7 +38,7 @@ const GlassGlobalStyle = createGlobalStyle`
   ${Nav}${Nav} {
     position: relative;
     width: auto;
-    margin: ${NAV_OFFSET}px 11px 0;
+    margin: ${rem(NAV_OFFSET)} 0.6875rem 0;
     box-sizing: border-box;
     ${glassSurface}
   }
@@ -105,12 +106,12 @@ const GlassGlobalStyle = createGlobalStyle`
 
   @media (max-width: 576px) {
     ${Nav}${Nav} {
-      margin: ${NAV_OFFSET_SM}px 6px 0;
-      border-radius: ${PANEL_RADIUS_SM}px;
+      margin: ${rem(NAV_OFFSET_SM)} 0.375rem 0;
+      border-radius: ${rem(PANEL_RADIUS_SM)};
     }
 
     ${Nav}${Nav}::after {
-      border-radius: ${PANEL_RADIUS_SM - 2}px;
+      border-radius: ${rem(PANEL_RADIUS_SM - 2)};
     }
   }
 
@@ -123,7 +124,7 @@ const GlassGlobalStyle = createGlobalStyle`
       width: 100%;
       margin: 0;
       border: 0;
-      border-bottom: 1px solid var(--dividing-line);
+      border-bottom: 0.0625rem solid var(--dividing-line);
       border-radius: 0;
     }
 

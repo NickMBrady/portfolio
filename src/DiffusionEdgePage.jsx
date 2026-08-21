@@ -46,7 +46,7 @@ export default function DiffusionEdgePage() {
           <BubbleDiv>
             <GithubBubble onClick={() => window.open('https://github.com/SpecialtyMaterials/diffusionGrain', '_blank')}>
               Github
-              <a href="https://github.com/SpecialtyMaterials/diffusionGrain" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '10px' }}>
+              <a href="https://github.com/SpecialtyMaterials/diffusionGrain" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '0.625rem' }}>
                 <FontAwesomeIcon icon={faGithub} size="1x" />
               </a>
             </GithubBubble>

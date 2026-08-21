@@ -70,7 +70,7 @@ I invented a novel moldable, ventilated violin chinrest that dramatically improv
           <BubbleDiv>
             <GithubBubble onClick={() => window.open('https://github.com/NickMBrady/formRest', '_blank')}>
               Github
-              <a href="https://github.com/NickMBrady/formRest" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '10px' }}>
+              <a href="https://github.com/NickMBrady/formRest" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '0.625rem' }}>
                 <FontAwesomeIcon icon={faGithub} size="1x" />
               </a>
             </GithubBubble>

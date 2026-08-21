@@ -104,7 +104,7 @@ Simulated fatigue, stress, and stiffness before ordering part machining and supe
             Finally, it was time to validate the linearity of the part.
           </Paragraph>
 
-          <div style={{display: 'flex', justifyContent: 'center', margin: '40px 0'}}>
+          <div style={{display: 'flex', justifyContent: 'center', margin: '2.5rem 0'}}>
             <Image src={graphImg} alt="Linearity analysis graph" style={{width: '70%'}} />
           </div>
 

@@ -100,7 +100,7 @@ export default function OrthoticProstheticPage() {
           <BubbleDiv>
             <GithubBubble onClick={() => window.open('https://github.com/NickMBrady/orthopedicProstheticGeneration', '_blank')}>
               Github
-              <a href="https://github.com/NickMBrady/orthopedicProstheticGeneration" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '10px' }}>
+              <a href="https://github.com/NickMBrady/orthopedicProstheticGeneration" target="_blank" rel="noopener noreferrer" style={{ paddingLeft: '0.625rem' }}>
                 <FontAwesomeIcon icon={faGithub} size="1x" />
               </a>
             </GithubBubble>
@@ -186,7 +186,7 @@ export default function OrthoticProstheticPage() {
             Prosthetic Socket
           </SubHeading>
           <div>
-            <SliderContainer style={{ paddingTop: 30, maxWidth: '600px', margin: '0 auto' }}>
+            <SliderContainer style={{ paddingTop: 30, maxWidth: '37.5rem', margin: '0 auto' }}>
               <div className="slider-container">
                 <Slider {...settingsImage}>
                   <ImageSliderDiv >
