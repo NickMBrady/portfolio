@@ -126,6 +126,7 @@ const GlassGlobalStyle = createGlobalStyle`
       border: 0;
       border-bottom: 0.0625rem solid var(--dividing-line);
       border-radius: 0;
+      box-shadow: none;
     }
 
     ${Nav}${Nav}::before,
